@@ -1,5 +1,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn"/></a>
+  <a href="https://orcid.org/0009-0002-6729-3701"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <br/>
   <a href="https://github.com/gabriel-t-ribeiro?tab=followers"><img src="https://img.shields.io/github/followers/gabriel-t-ribeiro?style=flat&logo=github&label=Followers&color=2D76BF" alt="Followers"/></a>
   <img src="https://komarev.com/ghpvc/?username=gabriel-t-ribeiro&color=2D76BF" alt="Profile views"/>
@@ -75,6 +76,12 @@ I work where mechanical engineering meets software: computer vision, optimizatio
   <img height="160" src="https://streak-stats.demolab.com/?user=gabriel-t-ribeiro&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 </p>
 
+### 📄 Publications
+
+- **Baldaia, D., & Ribeiro, G. (2026).** *Problem Optimisation using the GCMMA method: Optimisation of a vehicle's fuel consumption and maximisation of dental prosthesis lifespan.* In *Otimização Não-Linear em Engenharia – Trabalhos e Aplicações 2025/2026* (pp. 79–87). University of Aveiro. [doi:10.48528/48c3-x460](https://doi.org/10.48528/48c3-x460) · [Code](https://github.com/gabriel-t-ribeiro/Oleng_trabalho)
+
+Full list on [ORCID](https://orcid.org/0009-0002-6729-3701).
+
 ### 🌱 Interests
 
 Physics · Mathematics · Autonomous systems · Industrial vision · Water and energy systems · Engineering optimization · AI tools for research
@@ -82,6 +89,7 @@ Physics · Mathematics · Autonomous systems · Industrial vision · Water and e
 ### 📫 Get in touch
 
 <a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="Connect on LinkedIn"/></a>
+<a href="https://orcid.org/0009-0002-6729-3701"><img src="https://img.shields.io/badge/ORCID-0009--0002--6729--3701-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0002-6729-3701"/></a>
 
 Or open an issue on any of my public repos.
 <!-- Add an email badge here if you want one:
