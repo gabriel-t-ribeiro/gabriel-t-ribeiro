@@ -8,9 +8,13 @@ I work where mechanical engineering meets software: computer vision, optimizatio
 ### 🔭 What I'm working on
 
 - **MSc dissertation:** real-time adaptive control of pump operation in water supply systems (correcting day-ahead pump schedules as conditions change).
-- **MagLink:** a 20-year R&D concept for bimodal transit, where one vehicle drives autonomously on local streets and then switches to a high-speed Maglev track.
-- **LLM benchmarking:** does a smaller model that thinks harder beat a bigger model that thinks less? I compare accuracy, cost, and time on engineering coding tasks.
-- **Coursework:** injection-moulding simulation (Moldflow) and 3- and 5-axis CNC machining of a physical prototype.
+- **MagLink:** a 20-year R&D concept for bimodal transit, where one vehicle drives autonomously on local streets and 
+  then switches to a high-speed Maglev track. https://gabriel-t-ribeiro.github.io/MagLink/
+- **LLM benchmarking:** what are models capable of? what can they do? how can they do more?
+- **Coursework:**
+  -  injection-moulding simulation (Moldflow) and 3- and 5-axis CNC machining of a physical prototype.
+  - CNC machinig of an art piece. A inovative way of creating art, learning about machining and something with little 
+    research in the field.
 
 ### 🚀 Featured projects
 
@@ -28,19 +32,23 @@ I work where mechanical engineering meets software: computer vision, optimizatio
 
 **Languages:** Python · MATLAB · LaTeX · Typst · HTML/CSS/JS
 **Vision & ML:** OpenCV · PyTorch · YOLO (Ultralytics) · Open3D
-**Engineering:** Autodesk Moldflow · Ansys Polyflow · CAD/CAM (3- and 5-axis milling) · numerical optimization
-**Workflow:** Git & GitHub Actions · Ruff · pytest · AI coding agents (Claude Code, Antigravity)
+**Engineering:** Autodesk Fusion · Autodesk Moldflow · Ansys Polyflow · CAD/CAM (3- and 5-axis milling) · numerical 
+optimization
+**Workflow:** Git & GitHub Actions · Ruff · pytest · AI coding agents (Claude Code, Antigravity) · Terminal (Warp) 
+and PyCharm
 
 ### 🌱 Interests
 
-Autonomous systems · industrial vision · water and energy systems · engineering optimization · AI tools for research
+Physics · Mathmatics · Autonomous systems · industrial vision · water and energy systems · engineering optimization 
+· AI 
+tools 
+for 
+research
 
 ### 📫 Get in touch
 
 <!-- Add your links here, e.g.:
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
--->
-Open an issue on any of my repos, or reach me through my profile.
+--> [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
 
 ---
 
