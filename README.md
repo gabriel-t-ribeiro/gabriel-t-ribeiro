@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn"/></a>
+  <br/>
+  <a href="https://github.com/gabriel-t-ribeiro?tab=followers"><img src="https://img.shields.io/github/followers/gabriel-t-ribeiro?style=flat&logo=github&label=Followers&color=2D76BF" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=gabriel-t-ribeiro&color=2D76BF" alt="Profile views"/>
+</p>
+
 # Hi, I'm Gabriel 👋
 
 **MSc student in Mechanical Engineering at the University of Aveiro (Portugal).**
@@ -28,10 +35,45 @@ I work where mechanical engineering meets software: computer vision, optimizatio
 
 ### 🛠️ Tools & technologies
 
-- **Languages:** Python · MATLAB · LaTeX · Typst · HTML/CSS/JS
-- **Vision & ML:** OpenCV · PyTorch · YOLO (Ultralytics) · Open3D
-- **Engineering:** Autodesk Fusion · Autodesk Moldflow · Ansys Polyflow · CAD/CAM (3- and 5-axis milling) · numerical optimization
-- **Workflow:** Git & GitHub Actions · Ruff · pytest · AI coding agents (Claude Code, Antigravity) · Warp terminal · PyCharm
+**Languages**<br/>
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+**Vision & ML**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Open3D](https://img.shields.io/badge/Open3D-1B1B1B?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Engineering**<br/>
+![Autodesk Fusion](https://img.shields.io/badge/Autodesk%20Fusion-F15A24?style=for-the-badge&logo=autodesk&logoColor=white)
+![Autodesk Moldflow](https://img.shields.io/badge/Autodesk%20Moldflow-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
+![Ansys Polyflow](https://img.shields.io/badge/Ansys%20Polyflow-FFB71B?style=for-the-badge&logo=ansys&logoColor=black)
+![CAD/CAM 3- and 5-axis](https://img.shields.io/badge/CAD/CAM%203--%20and%205--axis-555555?style=for-the-badge&logo=autodesk&logoColor=white)
+
+**Workflow**<br/>
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-261230?style=for-the-badge&logo=ruff&logoColor=D7FF64)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![Warp](https://img.shields.io/badge/Warp-01A4FF?style=for-the-badge&logo=warp&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+### 📊 GitHub stats
+
+<p align="left">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabriel-t-ribeiro&theme=tokyonight" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabriel-t-ribeiro&theme=tokyonight" alt="Top languages"/>
+</p>
+<p align="left">
+  <img height="160" src="https://streak-stats.demolab.com/?user=gabriel-t-ribeiro&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
 
 ### 🌱 Interests
 
@@ -39,9 +81,11 @@ Physics · Mathematics · Autonomous systems · Industrial vision · Water and e
 
 ### 📫 Get in touch
 
-Open an issue on any of my repos, or reach me through my GitHub profile.
-<!-- Add your real links here, e.g.:
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
+<a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="Connect on LinkedIn"/></a>
+
+Or open an issue on any of my public repos.
+<!-- Add an email badge here if you want one:
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 -->
 
 ---
