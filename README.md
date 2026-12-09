@@ -8,13 +8,11 @@ I work where mechanical engineering meets software: computer vision, optimizatio
 ### 🔭 What I'm working on
 
 - **MSc dissertation:** real-time adaptive control of pump operation in water supply systems (correcting day-ahead pump schedules as conditions change).
-- **MagLink:** a 20-year R&D concept for bimodal transit, where one vehicle drives autonomously on local streets and 
-  then switches to a high-speed Maglev track. https://gabriel-t-ribeiro.github.io/MagLink/
-- **LLM benchmarking:** what are models capable of? what can they do? how can they do more?
+- **MagLink:** a 20-year R&D concept for bimodal transit, where one vehicle drives autonomously on local streets and then switches to a high-speed Maglev track. [Website](https://gabriel-t-ribeiro.github.io/MagLink/)
+- **LLM benchmarking:** what are models capable of? What can they do? How can they do more?
 - **Coursework:**
-  -  injection-moulding simulation (Moldflow) and 3- and 5-axis CNC machining of a physical prototype.
-  - CNC machinig of an art piece. A inovative way of creating art, learning about machining and something with little 
-    research in the field.
+  - Injection-moulding simulation (Moldflow) and 3- and 5-axis CNC machining of a physical prototype.
+  - CNC machining of an art piece: an innovative way of creating art and learning about machining, in an area with little research.
 
 ### 🚀 Featured projects
 
@@ -30,25 +28,21 @@ I work where mechanical engineering meets software: computer vision, optimizatio
 
 ### 🛠️ Tools & technologies
 
-**Languages:** Python · MATLAB · LaTeX · Typst · HTML/CSS/JS
-**Vision & ML:** OpenCV · PyTorch · YOLO (Ultralytics) · Open3D
-**Engineering:** Autodesk Fusion · Autodesk Moldflow · Ansys Polyflow · CAD/CAM (3- and 5-axis milling) · numerical 
-optimization
-**Workflow:** Git & GitHub Actions · Ruff · pytest · AI coding agents (Claude Code, Antigravity) · Terminal (Warp) 
-and PyCharm
+- **Languages:** Python · MATLAB · LaTeX · Typst · HTML/CSS/JS
+- **Vision & ML:** OpenCV · PyTorch · YOLO (Ultralytics) · Open3D
+- **Engineering:** Autodesk Fusion · Autodesk Moldflow · Ansys Polyflow · CAD/CAM (3- and 5-axis milling) · numerical optimization
+- **Workflow:** Git & GitHub Actions · Ruff · pytest · AI coding agents (Claude Code, Antigravity) · Warp terminal · PyCharm
 
 ### 🌱 Interests
 
-Physics · Mathmatics · Autonomous systems · industrial vision · water and energy systems · engineering optimization 
-· AI 
-tools 
-for 
-research
+Physics · Mathematics · Autonomous systems · Industrial vision · Water and energy systems · Engineering optimization · AI tools for research
 
 ### 📫 Get in touch
 
-<!-- Add your links here, e.g.:
---> [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
+Open an issue on any of my repos, or reach me through my GitHub profile.
+<!-- Add your real links here, e.g.:
+[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
+-->
 
 ---
 
