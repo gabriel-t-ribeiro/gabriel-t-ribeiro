@@ -1,4 +1,6 @@
 <p align="center">
+  <a href="https://gabriel-ribeiro.eu"><img src="https://img.shields.io/badge/Portfolio-gabriel--ribeiro.eu-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:gabriel@gabriel-ribeiro.eu"><img src="https://img.shields.io/badge/Email-gabriel%40gabriel--ribeiro.eu-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn"/></a>
   <a href="https://orcid.org/0009-0002-6729-3701"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <br/>
@@ -8,31 +10,36 @@
 
 # Hi, I'm Gabriel 👋
 
-**MSc student in Mechanical Engineering at the University of Aveiro (Portugal).**
-I work where mechanical engineering meets software: computer vision, optimization, simulation, and AI-assisted research tools.
+**A mechanical engineer who writes the software behind the experiment.**
+MSc student at the University of Aveiro (Portugal), working on computer vision, optimization and simulation for real physical systems.
+
+🌐 **Portfolio: [gabriel-ribeiro.eu](https://gabriel-ribeiro.eu)**. Every project there has something you can open, run or explore.
 
 ---
 
+### 🏆 Highlights
+
+- **2nd Best Research Project** in Capture the Future (SustainC, Nov 2026) for my CtF2 research internship at the University of Coimbra.
+- **Top-ranked class project** in Automation Systems: an AI surveillance camera that finds, follows and recognizes people.
+- **Published optimization report** ([doi:10.48528/48c3-x460](https://doi.org/10.48528/48c3-x460)), where unit checks caught a dimensional error in a published powertrain equation.
+
 ### 🔭 What I'm working on
 
-- **MSc dissertation:** real-time adaptive control of pump operation in water supply systems (correcting day-ahead pump schedules as conditions change).
-- **MagLink:** a 20-year R&D concept for bimodal transit, where one vehicle drives autonomously on local streets and then switches to a high-speed Maglev track ([Website](https://gabriel-t-ribeiro.github.io/MagLink/)).
-- **Large language model (LLM) benchmarking:** what are models capable of? What can they do? How can they do more?
-- **Coursework:**
-  - Injection-molding simulation (Moldflow) and 3- and 5-axis CNC machining of a physical prototype.
-  - CNC machining of an art piece: exploring freeform surface toolpaths in 3- and 5-axis milling.
+- **MSc dissertation:** real-time correction of pump schedules in water supply networks. Schedules are planned a day ahead, but real conditions drift during the day.
+- **Interactive explainers:** short pages built from the physics behind my projects, starting with [how one camera can measure distance](https://gabriel-ribeiro.eu/explainers/depth-from-defocus.html).
+- **MagLink:** a 20-year R&D proposal for an autonomous vehicle that drives on roads and rides maglev guideways ([proposal site](https://gabriel-t-ribeiro.github.io/MagLink/)).
 
 ### 🚀 Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AI-Powered Surveillance Camera**](https://github.com/gabriel-t-ribeiro/psa-pratica) | Detects and tracks people with a pan-tilt unit, recognizes faces, and announces them aloud. Top-ranked project in its class. [Live demo](https://gabriel-t-ribeiro.github.io/psa-pratica/) | Python · YOLOv8 · OpenCV |
-| [**CTF2 Python**](https://github.com/gabriel-t-ribeiro/CTF2_python) | Computer vision and 3D reconstruction for high-speed (2000–3200 FPS) flow-boiling videos. | Python · PyTorch · OpenCV |
-| [**Fuel Consumption Optimization (GCMMA)**](https://github.com/gabriel-t-ribeiro/Oleng_trabalho) | A nonlinear Globally Convergent Method of Moving Asymptotes (GCMMA) solver written from scratch and applied to a vehicle powertrain model. [Published report](https://doi.org/10.48528/48c3-x460) · [Live demo](https://gabriel-t-ribeiro.github.io/Oleng_trabalho/) | Python · NumPy |
-| [**SAVI Boxes**](https://github.com/gabriel-t-ribeiro/point_cloud_image_box_detection_SAVI_26) | Estimates the pose and size of boxes on a table from several RGB-D point clouds. | Python · Open3D |
-| [**scholar-kit**](https://github.com/gabriel-t-ribeiro/scholar-kit) | Local, offline tools that check academic writing quality and automate a university note vault. | Python |
-| [**agent-skills**](https://github.com/gabriel-t-ribeiro/agent-skills) | Reusable skills for AI coding agents (Claude Code, Antigravity) for scientific writing, figures, and paper reading. | Python · Markdown |
-| [**PPFM Report 2: Extrusion CAE**](https://github.com/gabriel-t-ribeiro/ppfm_report2_cae) | Computer-aided engineering (CAE) simulation of polymer extrusion through a die geometry. | Polyflow · LaTeX |
+| [**Flow-boiling vision & 3D reconstruction**](https://github.com/gabriel-t-ribeiro/CTF2_python) | CtF2 research internship, 2nd Best Research Project. Measures void fraction, bubble velocity and 3D bubble shape from high-speed video, with a single camera and no probe in the flow. Trains 42× faster than the previous MATLAB framework, with 97% F1 for vapor detection. [3D viewer](https://gabriel-ribeiro.eu/projects/ctf2-3d-viewer.html) | Python · PyTorch · OpenCV |
+| [**AI-Powered Surveillance Camera**](https://github.com/gabriel-t-ribeiro/psa-pratica) | Finds people, follows one with a pan-tilt unit, recognizes known faces and announces them aloud. The same code runs on a webcam, a Webots simulation and the real hardware. Top-ranked in its class. [Showcase](https://gabriel-t-ribeiro.github.io/psa-pratica/) | Python · YOLOv8 · MQTT |
+| [**Fuel-optimal driving (GCMMA)**](https://github.com/gabriel-t-ribeiro/Oleng_trabalho) | A Globally Convergent Method of Moving Asymptotes (GCMMA) solver written from scratch, minimizing a car's fuel use over a 10 km route with 100 nonlinear constraints. [Published report](https://doi.org/10.48528/48c3-x460) · [Live demo](https://gabriel-t-ribeiro.github.io/Oleng_trabalho/) | Python · NumPy |
+| [**Box pose from RGB-D point clouds**](https://github.com/gabriel-t-ribeiro/point_cloud_image_box_detection_SAVI_26) | Aligns several RGB-D cameras, segments the table and boxes, and estimates each box's pose and size. [Project site](https://gabriel-t-ribeiro.github.io/point_cloud_image_box_detection_SAVI_26/) | Python · Open3D |
+| [**Extrusion CAE**](https://github.com/gabriel-t-ribeiro/ppfm_report2_cae) | Computer-aided engineering (CAE) simulation of a polymer melt flowing through an extrusion die. | Ansys Polyflow · LaTeX |
+| [**scholar-kit**](https://github.com/gabriel-t-ribeiro/scholar-kit) | Local, zero-dependency tools that check scientific writing in English and European Portuguese and automate lecture-to-notes workflows. | Python |
+| [**agent-skills**](https://github.com/gabriel-t-ribeiro/agent-skills) | Skills for AI coding agents covering scientific writing, figure design, literature checks and repository automation. | Python · Markdown |
 
 ### 🛠️ Tools & technologies
 
@@ -89,14 +96,13 @@ Physics · Mathematics · Autonomous systems · Industrial vision · Water and e
 
 ### 📫 Get in touch
 
+<a href="https://gabriel-ribeiro.eu"><img src="https://img.shields.io/badge/Portfolio-gabriel--ribeiro.eu-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:gabriel@gabriel-ribeiro.eu"><img src="https://img.shields.io/badge/Email-gabriel%40gabriel--ribeiro.eu-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/gabriel-ribeiro-a448aa319"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjk0OCAxLjYzNy0xLjcxIDMuMzctMS43MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NC42MTN6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="Connect on LinkedIn"/></a>
 <a href="https://orcid.org/0009-0002-6729-3701"><img src="https://img.shields.io/badge/ORCID-0009--0002--6729--3701-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0002-6729-3701"/></a>
 
 Or open an issue on any of my public repos.
-<!-- Add an email badge here if you want one:
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
--->
 
 ---
 
-<p align="center"><i>Always building, measuring, and iterating. 🔧</i></p>
+<p align="center"><i>Measure first, check the units, write the tests. 🔧</i></p>
