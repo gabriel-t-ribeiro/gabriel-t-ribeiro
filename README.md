@@ -85,6 +85,7 @@ MSc student at the University of Aveiro (Portugal), working on computer vision, 
 
 ### 📄 Publications
 
+- **Ribeiro, G. (2026).** *Thinking Effort versus Model Tier in Coding Capability: A 4D Pareto Analysis of Accuracy, Cost, and Latency.* Zenodo Preprint (Dec. 13, 2026). [doi:10.5281/zenodo.25151388](https://doi.org/10.5281/zenodo.25151388)
 - **Baldaia, D., & Ribeiro, G. (2026).** *Problem Optimisation using the GCMMA method: Optimisation of a vehicle's fuel consumption and maximisation of dental prosthesis lifespan.* In *Otimização Não-Linear em Engenharia – Trabalhos e Aplicações 2025/2026* (pp. 79–87). University of Aveiro. [doi:10.48528/48c3-x460](https://doi.org/10.48528/48c3-x460) · [Code](https://github.com/gabriel-t-ribeiro/Oleng_trabalho)
 
 Full list on [ORCID](https://orcid.org/0009-0002-6729-3701).
