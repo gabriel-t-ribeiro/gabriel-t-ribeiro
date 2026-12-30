@@ -73,14 +73,11 @@ MSc student at the University of Aveiro (Portugal), working on computer vision, 
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
-<p align="left">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabriel-t-ribeiro&theme=tokyonight" alt="GitHub stats"/>
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabriel-t-ribeiro&theme=tokyonight" alt="Top languages"/>
-</p>
-<p align="left">
-  <img height="160" src="https://streak-stats.demolab.com/?user=gabriel-t-ribeiro&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<p align="center">
+  <img width="49%" src="assets/github-activity-cumulative.svg" alt="Cumulative GitHub contributions over the last 12 months including public and private counts"/>
+  <img width="49%" src="assets/github-activity-weekly.svg" alt="Weekly GitHub contribution cadence and 3-week moving average over the last 12 months"/>
 </p>
 
 ### 📄 Publications

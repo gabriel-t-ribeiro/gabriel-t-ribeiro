@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5b8cff"/><stop offset="0.55" stop-color="#7a5cf0"/><stop offset="1" stop-color="#2fb8b0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.2" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#171a21"/><stop offset="1" stop-color="#0d0f14"/>
+  </linearGradient>
+  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8fb0ff"/><stop offset="0.55" stop-color="#b89cff"/><stop offset="1" stop-color="#6fe0d0"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6fe0d0" stop-opacity="0.28"/>
+    <stop offset="0.6" stop-color="#7a5cf0" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#0d0f14" stop-opacity="0.0"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.45"/>
+  </filter>
+</defs>
+<rect width="840" height="460" rx="24" fill="url(#bg)"/>
+<rect width="840" height="460" rx="24" fill="url(#glow)"/>
+<g filter="url(#shadow)">
+  <rect x="42" y="34" width="756" height="392" rx="16" fill="url(#win)"/>
+</g>
+<rect x="42.5" y="34.5" width="755" height="391" rx="16" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+<line x1="42" y1="74" x2="798" y2="74" stroke="#fff" stroke-opacity="0.07"/>
+<circle cx="72" cy="54" r="6.5" fill="#ff5f57"/>
+<circle cx="93" cy="54" r="6.5" fill="#febc2e"/>
+<circle cx="114" cy="54" r="6.5" fill="#28c840"/>
+<g font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace">
+<text x="420.0" y="60" font-size="15.5" font-weight="500" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">zsh — github-activity · cumulative</tspan></text>
+<text x="76" y="114" font-size="21" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#b89cff">❯ </tspan><tspan fill="#eceef2">gh activity </tspan><tspan fill="#a2a8b3">--cumulative --12m</tspan></text>
+<text x="76" y="148" font-size="18" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6fe0d0">✓ </tspan><tspan fill="#eceef2">1,125 contributions</tspan><tspan fill="#6c7380"> · </tspan><tspan fill="#8fb0ff">566 public</tspan><tspan fill="#6c7380"> · </tspan><tspan fill="#ffc65c">559 private</tspan></text>
+<text x="76" y="180" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6c7380">Cumulative progress (rolling 12 months · no streak pressure)</tspan></text>
+<line x1="124" y1="360.0" x2="764" y2="360.0" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="364.5" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">0</tspan></text>
+<line x1="124" y1="330.4" x2="764" y2="330.4" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="334.9" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">300</tspan></text>
+<line x1="124" y1="300.8" x2="764" y2="300.8" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="305.3" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">600</tspan></text>
+<line x1="124" y1="271.2" x2="764" y2="271.2" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="275.7" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">900</tspan></text>
+<line x1="124" y1="241.6" x2="764" y2="241.6" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="246.1" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">1,200</tspan></text>
+<line x1="124" y1="212.0" x2="764" y2="212.0" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="216.5" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">1,500</tspan></text>
+<text x="124.0" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Dec</tspan></text>
+<text x="185.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Feb</tspan></text>
+<text x="234.76923076923077" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Mar</tspan></text>
+<text x="296.30769230769226" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Apr</tspan></text>
+<text x="345.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">May</tspan></text>
+<text x="407.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Jun</tspan></text>
+<text x="456.3076923076923" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Jul</tspan></text>
+<text x="505.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Aug</tspan></text>
+<text x="567.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Sep</tspan></text>
+<text x="616.3076923076924" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Oct</tspan></text>
+<text x="665.5384615384615" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Nov</tspan></text>
+<text x="727.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Dec</tspan></text>
+<path d="M 124.0,360.0 C 126.1,360.0 132.2,360.0 136.3,360.0 C 140.4,360.0 144.5,360.0 148.6,360.0 C 152.7,360.0 156.8,360.0 160.9,360.0 C 165.0,360.0 169.1,360.0 173.2,360.0 C 177.3,360.0 181.4,360.0 185.5,360.0 C 189.6,360.0 193.7,360.5 197.8,359.9 C 201.9,359.3 206.1,357.2 210.2,356.2 C 214.3,355.1 218.4,354.1 222.5,353.4 C 226.6,352.7 230.7,352.5 234.8,352.1 C 238.9,351.7 243.0,351.4 247.1,350.8 C 251.2,350.3 255.3,349.8 259.4,348.9 C 263.5,348.1 267.6,346.1 271.7,345.5 C 275.8,344.9 279.9,345.5 284.0,345.4 C 288.1,345.2 292.2,344.9 296.3,344.6 C 300.4,344.3 304.5,343.8 308.6,343.4 C 312.7,343.1 316.8,342.8 320.9,342.5 C 325.0,342.3 329.1,342.2 333.2,341.7 C 337.3,341.3 341.4,340.5 345.5,340.0 C 349.6,339.4 353.7,338.9 357.8,338.6 C 361.9,338.3 366.1,338.3 370.2,338.0 C 374.3,337.7 378.4,337.0 382.5,336.6 C 386.6,336.2 390.7,335.9 394.8,335.6 C 398.9,335.4 403.0,335.2 407.1,335.0 C 411.2,334.9 415.3,334.9 419.4,334.8 C 423.5,334.8 427.6,334.8 431.7,334.8 C 435.8,334.8 439.9,334.8 444.0,334.8 C 448.1,334.8 452.2,334.9 456.3,334.8 C 460.4,334.8 464.5,334.4 468.6,334.3 C 472.7,334.3 476.8,334.3 480.9,334.3 C 485.0,334.3 489.1,334.3 493.2,334.3 C 497.3,334.3 501.4,334.4 505.5,334.3 C 509.6,334.3 513.7,334.3 517.8,334.1 C 521.9,334.0 526.1,333.8 530.2,333.7 C 534.3,333.5 538.4,333.4 542.5,333.3 C 546.6,333.2 550.7,333.4 554.8,333.1 C 558.9,332.7 563.0,331.8 567.1,331.3 C 571.2,330.8 575.3,330.6 579.4,330.2 C 583.5,329.8 587.6,329.5 591.7,329.1 C 595.8,328.8 599.9,328.5 604.0,328.0 C 608.1,327.6 612.2,326.7 616.3,326.5 C 620.4,326.2 624.5,326.4 628.6,326.3 C 632.7,326.1 636.8,326.6 640.9,325.8 C 645.0,324.9 649.1,322.0 653.2,321.1 C 657.3,320.2 661.4,320.8 665.5,320.2 C 669.6,319.6 673.7,319.7 677.8,317.5 C 681.9,315.3 686.1,309.8 690.2,307.0 C 694.3,304.2 698.4,303.6 702.5,300.6 C 706.6,297.6 710.7,294.6 714.8,289.2 C 718.9,283.7 723.0,272.5 727.1,267.6 C 731.2,262.8 735.3,262.7 739.4,260.2 C 743.5,257.8 747.6,254.7 751.7,252.8 C 755.8,251.0 761.9,249.6 764.0,249.0 L 764.0,360.0 L 124.0,360.0 Z" fill="url(#areaGrad)"/>
+<path d="M 124.0,360.0 C 126.1,360.0 132.2,360.0 136.3,360.0 C 140.4,360.0 144.5,360.0 148.6,360.0 C 152.7,360.0 156.8,360.0 160.9,360.0 C 165.0,360.0 169.1,360.0 173.2,360.0 C 177.3,360.0 181.4,360.0 185.5,360.0 C 189.6,360.0 193.7,360.5 197.8,359.9 C 201.9,359.3 206.1,357.2 210.2,356.2 C 214.3,355.1 218.4,354.1 222.5,353.4 C 226.6,352.7 230.7,352.5 234.8,352.1 C 238.9,351.7 243.0,351.4 247.1,350.8 C 251.2,350.3 255.3,349.8 259.4,348.9 C 263.5,348.1 267.6,346.1 271.7,345.5 C 275.8,344.9 279.9,345.5 284.0,345.4 C 288.1,345.2 292.2,344.9 296.3,344.6 C 300.4,344.3 304.5,343.8 308.6,343.4 C 312.7,343.1 316.8,342.8 320.9,342.5 C 325.0,342.3 329.1,342.2 333.2,341.7 C 337.3,341.3 341.4,340.5 345.5,340.0 C 349.6,339.4 353.7,338.9 357.8,338.6 C 361.9,338.3 366.1,338.3 370.2,338.0 C 374.3,337.7 378.4,337.0 382.5,336.6 C 386.6,336.2 390.7,335.9 394.8,335.6 C 398.9,335.4 403.0,335.2 407.1,335.0 C 411.2,334.9 415.3,334.9 419.4,334.8 C 423.5,334.8 427.6,334.8 431.7,334.8 C 435.8,334.8 439.9,334.8 444.0,334.8 C 448.1,334.8 452.2,334.9 456.3,334.8 C 460.4,334.8 464.5,334.4 468.6,334.3 C 472.7,334.3 476.8,334.3 480.9,334.3 C 485.0,334.3 489.1,334.3 493.2,334.3 C 497.3,334.3 501.4,334.4 505.5,334.3 C 509.6,334.3 513.7,334.3 517.8,334.1 C 521.9,334.0 526.1,333.8 530.2,333.7 C 534.3,333.5 538.4,333.4 542.5,333.3 C 546.6,333.2 550.7,333.4 554.8,333.1 C 558.9,332.7 563.0,331.8 567.1,331.3 C 571.2,330.8 575.3,330.6 579.4,330.2 C 583.5,329.8 587.6,329.5 591.7,329.1 C 595.8,328.8 599.9,328.5 604.0,328.0 C 608.1,327.6 612.2,326.7 616.3,326.5 C 620.4,326.2 624.5,326.4 628.6,326.3 C 632.7,326.1 636.8,326.6 640.9,325.8 C 645.0,324.9 649.1,322.0 653.2,321.1 C 657.3,320.2 661.4,320.8 665.5,320.2 C 669.6,319.6 673.7,319.7 677.8,317.5 C 681.9,315.3 686.1,309.8 690.2,307.0 C 694.3,304.2 698.4,303.6 702.5,300.6 C 706.6,297.6 710.7,294.6 714.8,289.2 C 718.9,283.7 723.0,272.5 727.1,267.6 C 731.2,262.8 735.3,262.7 739.4,260.2 C 743.5,257.8 747.6,254.7 751.7,252.8 C 755.8,251.0 761.9,249.6 764.0,249.0" fill="none" stroke="url(#lineGrad)" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="764.0" cy="249.0" r="6" fill="#6fe0d0" stroke="#0d0f14" stroke-width="2.5"/>
+<text x="752.0" y="237.0" font-size="16" font-weight="600" text-anchor="end" xml:space="preserve"><tspan fill="#6fe0d0">1,125</tspan></text>
+<text x="76" y="408" font-size="13.5" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6fe0d0">● </tspan><tspan fill="#6c7380">auto-updated via GitHub Actions · private repo names never exposed</tspan></text>
+</g></svg>

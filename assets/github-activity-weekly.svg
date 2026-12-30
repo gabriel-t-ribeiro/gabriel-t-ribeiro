@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5b8cff"/><stop offset="0.55" stop-color="#7a5cf0"/><stop offset="1" stop-color="#2fb8b0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.2" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#171a21"/><stop offset="1" stop-color="#0d0f14"/>
+  </linearGradient>
+  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8fb0ff"/><stop offset="0.55" stop-color="#b89cff"/><stop offset="1" stop-color="#6fe0d0"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6fe0d0" stop-opacity="0.28"/>
+    <stop offset="0.6" stop-color="#7a5cf0" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#0d0f14" stop-opacity="0.0"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.45"/>
+  </filter>
+</defs>
+<rect width="840" height="460" rx="24" fill="url(#bg)"/>
+<rect width="840" height="460" rx="24" fill="url(#glow)"/>
+<g filter="url(#shadow)">
+  <rect x="42" y="34" width="756" height="392" rx="16" fill="url(#win)"/>
+</g>
+<rect x="42.5" y="34.5" width="755" height="391" rx="16" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+<line x1="42" y1="74" x2="798" y2="74" stroke="#fff" stroke-opacity="0.07"/>
+<circle cx="72" cy="54" r="6.5" fill="#ff5f57"/>
+<circle cx="93" cy="54" r="6.5" fill="#febc2e"/>
+<circle cx="114" cy="54" r="6.5" fill="#28c840"/>
+<g font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace">
+<text x="420.0" y="60" font-size="15.5" font-weight="500" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">zsh — github-activity · weekly</tspan></text>
+<text x="76" y="114" font-size="21" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#b89cff">❯ </tspan><tspan fill="#eceef2">gh activity </tspan><tspan fill="#a2a8b3">--weekly --12m</tspan></text>
+<text x="76" y="148" font-size="18" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6fe0d0">✓ </tspan><tspan fill="#b89cff">30 PRs</tspan><tspan fill="#6c7380"> · </tspan><tspan fill="#8fb0ff">49 issues</tspan><tspan fill="#6c7380"> · </tspan><tspan fill="#a2a8b3">31 repos</tspan><tspan fill="#6c7380"> · </tspan><tspan fill="#6fe0d0">peak 218/wk</tspan></text>
+<text x="76" y="180" font-size="15" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6c7380">Weekly cadence &amp; rate of change (rolling 12 months)</tspan></text>
+<line x1="124" y1="360.0" x2="764" y2="360.0" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="364.5" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">0</tspan></text>
+<line x1="124" y1="335.3" x2="764" y2="335.3" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="339.8333333333333" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">50</tspan></text>
+<line x1="124" y1="310.7" x2="764" y2="310.7" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="315.1666666666667" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">100</tspan></text>
+<line x1="124" y1="286.0" x2="764" y2="286.0" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="290.5" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">150</tspan></text>
+<line x1="124" y1="261.3" x2="764" y2="261.3" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="265.83333333333337" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">200</tspan></text>
+<line x1="124" y1="236.7" x2="764" y2="236.7" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="241.16666666666666" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">250</tspan></text>
+<line x1="124" y1="212.0" x2="764" y2="212.0" stroke="#fff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+<text x="112" y="216.5" font-size="14" font-weight="400" text-anchor="end" xml:space="preserve"><tspan fill="#6c7380">300</tspan></text>
+<text x="124.0" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Dec</tspan></text>
+<text x="185.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Feb</tspan></text>
+<text x="234.76923076923077" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Mar</tspan></text>
+<text x="296.30769230769226" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Apr</tspan></text>
+<text x="345.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">May</tspan></text>
+<text x="407.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Jun</tspan></text>
+<text x="456.3076923076923" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Jul</tspan></text>
+<text x="505.53846153846155" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Aug</tspan></text>
+<text x="567.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Sep</tspan></text>
+<text x="616.3076923076924" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Oct</tspan></text>
+<text x="665.5384615384615" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Nov</tspan></text>
+<text x="727.0769230769231" y="384" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan fill="#6c7380">Dec</tspan></text>
+<rect x="120.9" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="133.2" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="145.5" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="157.8" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="170.1" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="182.4" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="194.7" y="359.5" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="207.0" y="341.3" width="6.3" height="18.7" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="219.3" y="346.2" width="6.3" height="13.8" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="231.6" y="353.6" width="6.3" height="6.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="243.9" y="353.6" width="6.3" height="6.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="256.2" y="350.6" width="6.3" height="9.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="268.6" y="342.7" width="6.3" height="17.3" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="280.9" y="359.5" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="293.2" y="356.1" width="6.3" height="3.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="305.5" y="354.1" width="6.3" height="5.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="317.8" y="355.6" width="6.3" height="4.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="330.1" y="356.1" width="6.3" height="3.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="342.4" y="351.1" width="6.3" height="8.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="354.7" y="353.1" width="6.3" height="6.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="367.0" y="357.0" width="6.3" height="3.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="379.3" y="353.1" width="6.3" height="6.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="391.6" y="355.1" width="6.3" height="4.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="403.9" y="357.0" width="6.3" height="3.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="416.2" y="359.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="428.6" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="440.9" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="453.2" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="465.5" y="357.5" width="6.3" height="2.5" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="477.8" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="490.1" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="502.4" y="360.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="514.7" y="359.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="527.0" y="357.5" width="6.3" height="2.5" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="539.3" y="358.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="551.6" y="359.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="563.9" y="351.1" width="6.3" height="8.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="576.2" y="354.6" width="6.3" height="5.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="588.6" y="354.6" width="6.3" height="5.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="600.9" y="354.6" width="6.3" height="5.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="613.2" y="352.1" width="6.3" height="7.9" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="625.5" y="359.0" width="6.3" height="2.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="637.8" y="357.5" width="6.3" height="2.5" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="650.1" y="336.8" width="6.3" height="23.2" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="662.4" y="355.6" width="6.3" height="4.4" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="674.7" y="346.2" width="6.3" height="13.8" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="687.0" y="307.7" width="6.3" height="52.3" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="699.3" y="327.9" width="6.3" height="32.1" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="711.6" y="302.8" width="6.3" height="57.2" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="723.9" y="252.5" width="6.3" height="107.5" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="736.2" y="323.0" width="6.3" height="37.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="748.6" y="323.0" width="6.3" height="37.0" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<rect x="760.9" y="340.8" width="6.3" height="19.2" rx="2.5" fill="#8fb0ff" fill-opacity="0.22"/>
+<path d="M 124.0,360.0 C 126.1,360.0 132.2,360.0 136.3,360.0 C 140.4,360.0 144.5,360.0 148.6,360.0 C 152.7,360.0 156.8,360.0 160.9,360.0 C 165.0,360.0 169.1,360.0 173.2,360.0 C 177.3,360.0 181.4,360.9 185.5,359.8 C 189.6,358.8 193.7,355.4 197.8,353.6 C 201.9,351.8 206.1,350.1 210.2,349.0 C 214.3,347.9 218.4,346.7 222.5,347.0 C 226.6,347.4 230.7,350.2 234.8,351.1 C 238.9,352.1 243.0,353.0 247.1,352.6 C 251.2,352.2 255.3,349.3 259.4,349.0 C 263.5,348.7 267.6,350.3 271.7,351.0 C 275.8,351.6 279.9,351.8 284.0,352.8 C 288.1,353.7 292.2,356.1 296.3,356.5 C 300.4,357.0 304.5,355.5 308.6,355.2 C 312.7,355.0 316.8,355.4 320.9,355.2 C 325.0,355.1 329.1,354.5 333.2,354.2 C 337.3,353.9 341.4,353.5 345.5,353.4 C 349.6,353.3 353.7,353.6 357.8,353.8 C 361.9,353.9 366.1,354.2 370.2,354.4 C 374.3,354.6 378.4,355.0 382.5,355.1 C 386.6,355.2 390.7,354.7 394.8,355.1 C 398.9,355.4 403.0,356.4 407.1,357.0 C 411.2,357.6 415.3,358.2 419.4,358.7 C 423.5,359.1 427.6,359.5 431.7,359.7 C 435.8,359.9 439.9,360.1 444.0,360.0 C 448.1,359.9 452.2,359.3 456.3,359.2 C 460.4,359.0 464.5,359.2 468.6,359.2 C 472.7,359.2 476.8,359.0 480.9,359.2 C 485.0,359.3 489.1,359.9 493.2,360.0 C 497.3,360.1 501.4,359.9 505.5,359.7 C 509.6,359.5 513.7,359.1 517.8,358.8 C 521.9,358.6 526.1,358.3 530.2,358.2 C 534.3,358.1 538.4,358.5 542.5,358.2 C 546.6,357.8 550.7,356.6 554.8,356.1 C 558.9,355.5 563.0,355.3 567.1,354.9 C 571.2,354.5 575.3,353.5 579.4,353.4 C 583.5,353.4 587.6,354.5 591.7,354.6 C 595.8,354.6 599.9,353.6 604.0,353.8 C 608.1,353.9 612.2,354.8 616.3,355.2 C 620.4,355.6 624.5,356.9 628.6,356.2 C 632.7,355.5 636.8,352.2 640.9,351.1 C 645.0,350.1 649.1,350.8 653.2,350.0 C 657.3,349.1 661.4,348.4 665.5,346.2 C 669.6,343.9 673.7,339.6 677.8,336.5 C 681.9,333.3 686.1,331.2 690.2,327.3 C 694.3,323.3 698.4,318.3 702.5,312.8 C 706.6,307.3 710.7,297.7 714.8,294.4 C 718.9,291.0 723.0,291.9 727.1,292.7 C 731.2,293.6 735.3,293.5 739.4,299.5 C 743.5,305.5 747.6,323.5 751.7,328.9 C 755.8,334.3 761.9,331.4 764.0,331.9 L 764.0,360.0 L 124.0,360.0 Z" fill="url(#areaGrad)"/>
+<path d="M 124.0,360.0 C 126.1,360.0 132.2,360.0 136.3,360.0 C 140.4,360.0 144.5,360.0 148.6,360.0 C 152.7,360.0 156.8,360.0 160.9,360.0 C 165.0,360.0 169.1,360.0 173.2,360.0 C 177.3,360.0 181.4,360.9 185.5,359.8 C 189.6,358.8 193.7,355.4 197.8,353.6 C 201.9,351.8 206.1,350.1 210.2,349.0 C 214.3,347.9 218.4,346.7 222.5,347.0 C 226.6,347.4 230.7,350.2 234.8,351.1 C 238.9,352.1 243.0,353.0 247.1,352.6 C 251.2,352.2 255.3,349.3 259.4,349.0 C 263.5,348.7 267.6,350.3 271.7,351.0 C 275.8,351.6 279.9,351.8 284.0,352.8 C 288.1,353.7 292.2,356.1 296.3,356.5 C 300.4,357.0 304.5,355.5 308.6,355.2 C 312.7,355.0 316.8,355.4 320.9,355.2 C 325.0,355.1 329.1,354.5 333.2,354.2 C 337.3,353.9 341.4,353.5 345.5,353.4 C 349.6,353.3 353.7,353.6 357.8,353.8 C 361.9,353.9 366.1,354.2 370.2,354.4 C 374.3,354.6 378.4,355.0 382.5,355.1 C 386.6,355.2 390.7,354.7 394.8,355.1 C 398.9,355.4 403.0,356.4 407.1,357.0 C 411.2,357.6 415.3,358.2 419.4,358.7 C 423.5,359.1 427.6,359.5 431.7,359.7 C 435.8,359.9 439.9,360.1 444.0,360.0 C 448.1,359.9 452.2,359.3 456.3,359.2 C 460.4,359.0 464.5,359.2 468.6,359.2 C 472.7,359.2 476.8,359.0 480.9,359.2 C 485.0,359.3 489.1,359.9 493.2,360.0 C 497.3,360.1 501.4,359.9 505.5,359.7 C 509.6,359.5 513.7,359.1 517.8,358.8 C 521.9,358.6 526.1,358.3 530.2,358.2 C 534.3,358.1 538.4,358.5 542.5,358.2 C 546.6,357.8 550.7,356.6 554.8,356.1 C 558.9,355.5 563.0,355.3 567.1,354.9 C 571.2,354.5 575.3,353.5 579.4,353.4 C 583.5,353.4 587.6,354.5 591.7,354.6 C 595.8,354.6 599.9,353.6 604.0,353.8 C 608.1,353.9 612.2,354.8 616.3,355.2 C 620.4,355.6 624.5,356.9 628.6,356.2 C 632.7,355.5 636.8,352.2 640.9,351.1 C 645.0,350.1 649.1,350.8 653.2,350.0 C 657.3,349.1 661.4,348.4 665.5,346.2 C 669.6,343.9 673.7,339.6 677.8,336.5 C 681.9,333.3 686.1,331.2 690.2,327.3 C 694.3,323.3 698.4,318.3 702.5,312.8 C 706.6,307.3 710.7,297.7 714.8,294.4 C 718.9,291.0 723.0,291.9 727.1,292.7 C 731.2,293.6 735.3,293.5 739.4,299.5 C 743.5,305.5 747.6,323.5 751.7,328.9 C 755.8,334.3 761.9,331.4 764.0,331.9" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="727.1" cy="252.5" r="5" fill="#6fe0d0" stroke="#0d0f14" stroke-width="2"/>
+<text x="720" y="242.45333333333332" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan fill="#6fe0d0">peak 218/wk</tspan></text>
+<text x="76" y="408" font-size="13.5" font-weight="400" text-anchor="start" xml:space="preserve"><tspan fill="#6fe0d0">● </tspan><tspan fill="#6c7380">auto-updated via GitHub Actions · private repo names never exposed</tspan></text>
+</g></svg>
