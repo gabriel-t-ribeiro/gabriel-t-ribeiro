@@ -76,8 +76,10 @@ MSc student at the University of Aveiro (Portugal), working on computer vision, 
 ### 📊 GitHub activity
 
 <p align="center">
-  <img width="49%" src="assets/github-activity-cumulative.svg" alt="Cumulative GitHub contributions over the last 12 months including public and private counts"/>
-  <img width="49%" src="assets/github-activity-weekly.svg" alt="Weekly GitHub contribution cadence and 3-week moving average over the last 12 months"/>
+  <img width="840" src="assets/github-activity-cumulative.svg" alt="Cumulative GitHub contributions over the last 12 months including public and private counts"/>
+</p>
+<p align="center">
+  <img width="840" src="assets/github-activity-weekly.svg" alt="Weekly GitHub contribution cadence and 3-week moving average over the last 12 months"/>
 </p>
 
 ### 📄 Publications
