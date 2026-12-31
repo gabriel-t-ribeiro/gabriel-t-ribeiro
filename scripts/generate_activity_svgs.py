@@ -163,14 +163,23 @@ def build_svg(viewer, mode):
     if mode == "cumulative":
         title = "zsh — github-activity · cumulative"
         b.append(runs(x, 114, [("❯ ", VIOLET), ("gh activity ", FG), ("--cumulative --12m", DIM)], 21))
-        b.append(runs(x, 148, [
-            ("✓ ", TEAL),
-            (f"{total:,} contributions", FG),
-            (" · ", MUTE),
-            (f"{public:,} public", BLUE),
-            (" · ", MUTE),
-            (f"{private:,} private", AMBER),
-        ], 18))
+        if private > 0:
+            summary_parts = [
+                ("✓ ", TEAL),
+                (f"{total:,} contributions", FG),
+                (" · ", MUTE),
+                (f"{public:,} public", BLUE),
+                (" · ", MUTE),
+                (f"{private:,} private", AMBER),
+            ]
+        else:
+            summary_parts = [
+                ("✓ ", TEAL),
+                (f"{total:,} contributions", FG),
+                (" · ", MUTE),
+                ("public + private", BLUE),
+            ]
+        b.append(runs(x, 148, summary_parts, 18))
         subtitle = "Cumulative progress (rolling 12 months · no streak pressure)"
         vals = []
         acc = 0
