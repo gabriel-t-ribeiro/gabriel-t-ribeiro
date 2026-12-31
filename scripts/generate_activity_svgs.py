@@ -24,7 +24,7 @@ GRAPHQL_QUERY = """
 {
   viewer {
     login
-    repositories(ownerAffiliations: OWNER) { totalCount }
+    repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
     contributionsCollection {
       totalCommitContributions
       restrictedContributionsCount
@@ -191,7 +191,7 @@ def build_svg(viewer, mode):
             (" · ", MUTE),
             (f"{issues} issues", BLUE),
             (" · ", MUTE),
-            (f"{repos} repos", DIM),
+            (f"{repos} public repos", DIM),
             (" · ", MUTE),
             (f"peak {peak_val}/wk", TEAL),
         ], 18))
