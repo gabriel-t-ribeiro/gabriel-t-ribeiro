@@ -277,7 +277,7 @@ def build_svg(viewer, mode):
         b.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="5" fill="{TEAL}" stroke="#0d0f14" stroke-width="2"/>')
         b.append(runs(min(px, x1 - 44), max(y0 + 10, py - 10), [(f"peak {vals[peak_i]}/wk", TEAL)], 16, 600, "middle"))
 
-    b.append(runs(x, 408, [("● ", TEAL), ("auto-updated via GitHub Actions · private repo names never exposed", MUTE)], 13.5))
+    b.append(runs(x, 408, [("● ", TEAL), ("auto-updated via GitHub Actions", MUTE)], 13.5))
     return scene(title, "\n".join(b))
 
 
